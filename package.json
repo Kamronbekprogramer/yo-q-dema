@@ -1,0 +1,14 @@
+{
+  "name": "tanlov",
+  "version": "1.0.0",
+  "description": "Ijodiy taklifnoma: ketma-ket savollar, javoblar Telegram botga keladi",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  }
+}
